@@ -156,6 +156,27 @@ La clé reste en mémoire et n'est **jamais** enregistrée dans les flux. À cha
 - `assets/screenshots/` : images capturées ou collées (créé à côté du script).
 - Les fichiers `.json` d'actions, de macros et de flux sont enregistrés à l'endroit que tu choisis.
 
+  ## 🧪 Tests
+
+Les tests vérifient la logique sans ouvrir de fenêtre ni contrôler la souris (tkinter et pynput sont simulés) : recherche d'image, étapes du workflow, sauvegarde et chargement des fichiers `.json`.
+
+**Windows (PowerShell)** :
+```powershell
+python -m venv venv
+venv\Scripts\python -m pip install -r requirements-dev.txt
+venv\Scripts\python -m pytest
+```
+
+**Linux** :
+```bash
+python3 -m venv venv
+source venv/bin/activate
+pip install -r requirements-dev.txt
+pytest
+```
+
+Résultat attendu : `17 passed`. Les tests tournent aussi automatiquement sur Windows et Linux à chaque `push` via GitHub Actions.
+
 ## ⚠️ Avertissement
 
 Utilise cet outil de façon responsable. L'automatisation peut être interdite par les conditions d'utilisation de certains jeux ou services (risque de bannissement). Tu en es seul responsable.
