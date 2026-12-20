@@ -1,35 +1,19 @@
-# === PyInstaller ===
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.pytest_cache/
+
+# Compilation PyInstaller
 build/
 dist/
 *.spec
 
-# === Python ===
-__pycache__/
-*.py[cod]
-*$py.class
-*.so
-.Python
+# Captures créées par l'application
+assets/screenshots/
 
-# === Environnement virtuel ===
-venv/
-.venv/
-env/
-ENV/
-
-# === IDE ===
+# Éditeurs / système
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# === Fichiers système ===
-Thumbs.db
 .DS_Store
-desktop.ini
-
-# === Fichiers de sauvegarde utilisateur ===
-# (Les configs JSON sont spécifiques à chaque utilisateur)
-autoclicker_actions.json
-
-# === Logs ===
-*.log
+Thumbs.db
