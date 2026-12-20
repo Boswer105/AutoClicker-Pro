@@ -160,6 +160,8 @@ La clé reste en mémoire et n'est **jamais** enregistrée dans les flux. À cha
 
 Les tests vérifient la logique sans ouvrir de fenêtre ni contrôler la souris (tkinter et pynput sont simulés) : recherche d'image, étapes du workflow, sauvegarde et chargement des fichiers `.json`.
 
+> Lance ces commandes depuis la racine du projet (le dossier qui contient `autoclicker.py`).
+
 **Windows (PowerShell)** :
 ```powershell
 python -m venv venv
