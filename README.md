@@ -162,6 +162,21 @@ La clé reste en mémoire et n'est **jamais** enregistrée dans les flux. À cha
 - `assets/screenshots/` : images capturées ou collées (créé à côté du script).
 - Les fichiers `.json` d'actions, de macros et de flux sont enregistrés à l'endroit que tu choisis.
 
+## 🗂️ Structure du dépôt
+
+```text
+.
+├── autoclicker.py          # l'application
+├── requirements.txt        # dépendances d'exécution
+├── requirements-dev.txt    # + pytest pour les tests
+├── pytest.ini
+├── tests/                  # tests automatiques (sans écran)
+├── .github/workflows/      # intégration continue (GitHub Actions)
+├── .gitignore
+├── LICENSE
+└── README.md
+```
+
 ## 🧪 Tests
 
 Les tests vérifient la logique sans ouvrir de fenêtre ni contrôler la souris (tkinter et pynput sont simulés) : recherche d'image, étapes du workflow, sauvegarde et chargement des fichiers `.json`.
@@ -184,6 +199,10 @@ pytest
 ```
 
 Résultat attendu : `17 passed`. Les tests tournent aussi automatiquement sur Windows et Linux à chaque `push` via GitHub Actions.
+
+## 📄 Licence
+
+Distribué sous licence **MIT** (voir `LICENSE`).
 
 ## ⚠️ Avertissement
 
