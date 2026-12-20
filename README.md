@@ -117,9 +117,15 @@ Remarques Windows :
 sudo apt update
 sudo apt install python3 python3-pip python3-venv python3-tk xclip
 ```
-**Fedora :** `sudo dnf install python3 python3-pip python3-tkinter xclip`
-**Arch :** `sudo pacman -S python python-pip tk xclip`
+**Fedora :**
+```bash
+sudo dnf install python3 python3-pip python3-tkinter xclip
+```
 
+**Arch :**
+```bash
+sudo pacman -S python python-pip tk xclip
+```
 (`xclip` sert au bouton **Coller** d'une image du presse-papiers.)
 
 Puis :
