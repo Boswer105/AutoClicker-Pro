@@ -1,6 +1,7 @@
 # 🖱️ AutoClicker Pro
 
 Suite d'automatisation de bureau en Python / Tkinter : autoclicker, enregistreur de macros, **recherche d'image à l'écran** et **constructeur de workflows**. Interface sombre, entièrement en français.
+
 <img width="749" height="930" alt="image" src="https://github.com/user-attachments/assets/46410d44-4511-41d8-b904-0331d4b5ec1f" />
 
 ---
