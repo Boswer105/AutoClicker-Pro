@@ -156,7 +156,7 @@ La clé reste en mémoire et n'est **jamais** enregistrée dans les flux. À cha
 - `assets/screenshots/` : images capturées ou collées (créé à côté du script).
 - Les fichiers `.json` d'actions, de macros et de flux sont enregistrés à l'endroit que tu choisis.
 
-  ## 🧪 Tests
+## 🧪 Tests
 
 Les tests vérifient la logique sans ouvrir de fenêtre ni contrôler la souris (tkinter et pynput sont simulés) : recherche d'image, étapes du workflow, sauvegarde et chargement des fichiers `.json`.
 
